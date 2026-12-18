@@ -1,7 +1,7 @@
 {
-  "name": "Bibliobus – Knjižnica Ptuj",
+  "name": "Bibliobus – Knjižnica Mirana Jarca Novo mesto",
   "short_name": "Bibliobus",
-  "description": "Razpored obiskov bibliobusa Knjižnice Ivana Potrča Ptuj 2026",
+  "description": "Razpored obiskov bibliobusa Knjižnice Mirana Jarca Novo mesto 2027",
   "start_url": "./",
   "id": "./",
   "display": "standalone",
