@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Bibliobus – Razpored obiskov 2026</title>
+<title>Bibliobus – Razpored obiskov 2027</title>
 
 <!-- PWA -->
 <link rel="manifest" href="manifest.json">
@@ -15,12 +15,12 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 
 <!-- SEO -->
-<meta name="description" content="Razpored obiskov bibliobusa Knjižnice Ivana Potrča Ptuj 2026 – 56 postajališč v 16 občinah">
-<meta property="og:title" content="Bibliobus – Razpored obiskov 2026">
+<meta name="description" content="Razpored obiskov bibliobusa Knjižnice Mirana Jarca Novo mesto 2027 – 68 postajališč v 12-ih občinah in Hrvaškem (obmejno območje)">
+<meta property="og:title" content="Bibliobus – Razpored obiskov 2027">
 <meta property="og:description" content="Poišči kdaj pride bibliobus k tebi">
 <meta property="og:image" content="icon-512.png">
 
-<!-- Google Analytics 4 -->
+<!-- Google Analytics 4 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G9SDTXHN42"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -28,7 +28,7 @@
   gtag('js', new Date());
   gtag('config', 'G-G9SDTXHN42');
 </script>
-
+-->
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -141,10 +141,10 @@
       <div class="bb-icon"><img src="icon-512.png" style="width:100%;height:100%;object-fit:cover;" alt="Bibliobus"></div>
       <div>
         <div class="bb-title">Bibliobus</div>
-        <div class="bb-subtitle">Knjižnica Ivana Potrča Ptuj</div>
+        <div class="bb-subtitle">Knjižnica Mirana Jarca Novo mesto</div>
       </div>
     </div>
-    <div class="bb-tagline">Potujoča knjižnica · <span>56 postajališč v 16 občinah</span> · 2026</div>
+    <div class="bb-tagline">Potujoča knjižnica · <span>68 postajališč v 12-ih občinah</span> · 2027</div>
   </div>
 </div>
 <div class="bb-main">
@@ -161,7 +161,7 @@
   <div id="view-danes" class="bb-view active">
     <div class="bb-controls">
       <button class="bb-nav" onclick="changeDay(-1)">&#8249;</button>
-      <input type="date" class="bb-date-input" id="datePicker" onchange="onDateChange(this.value)" min="2026-01-01" max="2026-12-31">
+      <input type="date" class="bb-date-input" id="datePicker" onchange="onDateChange(this.value)" min="2027-01-01" max="2027-12-31">
       <button class="bb-nav" onclick="changeDay(1)">&#8250;</button>
     </div>
     <div id="dayOutput"></div>
@@ -171,7 +171,7 @@
       <span class="bb-search-icon">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       </span>
-      <input type="text" class="bb-search-input" id="searchInput" placeholder="Vpiši ime postajališča (npr. Dornava, Majšperk…)" oninput="onSearch(this.value)">
+      <input type="text" class="bb-search-input" id="searchInput" placeholder="Vpiši ime postajališča (npr. Veliki Slatnik, Prevole …)" oninput="onSearch(this.value)">
     </div>
     <div id="searchOutput"></div>
   </div>
@@ -189,7 +189,7 @@
     </div>
   </div>
   <div class="bb-footer">
-    📞 051 310 594 &nbsp;·&nbsp; <a href="mailto:storitve@knjiznica-ptuj.si">storitve@knjiznica-ptuj.si</a> &nbsp;·&nbsp; <a href="https://www.knjiznica-ptuj.si" target="_blank">knjiznica-ptuj.si</a>
+    📞 040 421 807 &nbsp;·&nbsp; <a href="mailto:info@kmj.si">info@kmj.si</a> &nbsp;·&nbsp; <a href="https://www.kmj.si" target="_blank">kmj.si</a>
   </div>
 
   <!-- PWA Install Banner -->
@@ -203,15 +203,15 @@
 // KONFIGURACIJA – zamenjaj samo ta razdelek za leto 2027+
 // ============================================================
 const CONFIG = {
-  leto: 2026,
-  postajalisca: 56,
-  obcine: 16,
-  tel: '051 310 594',
-  email: 'storitve@knjiznica-ptuj.si',
-  web: 'https://www.knjiznica-ptuj.si'
+  leto: 2027,
+  postajalisca: 68,
+  obcine: 12,
+  tel: '040 421 807',
+  email: 'info@kmj.si',
+  web: 'https://www.kmj.si'
 };
 
-// ── KOORDINATE – popravljene 2026-07 ──
+// ── KOORDINATE – popravljene 2026-12 ──
 const COORDS = {
   "Apače TRG":         [46.3759444, 15.8005556],  // popravljeno
   "Borovci GD":        [46.4173849, 15.9425824],
@@ -277,7 +277,7 @@ const COORDS = {
 
 // ── PRAZNIKI ──
 const HOLIDAYS = {
-  "2026-01-01": "Novo leto – praznik",
+  "2027-01-01": "Novo leto – praznik",
   "2026-02-17": "Pustni torek – ne vozimo",
   "2026-04-06": "Velikonočni ponedeljek – praznik",
   "2026-04-27": "Dan upora proti okupatorju – praznik"
