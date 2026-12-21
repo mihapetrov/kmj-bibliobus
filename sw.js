@@ -1,11 +1,11 @@
 // Bibliobus Service Worker – offline podpora
-const CACHE = 'bibliobus-v11';
+const CACHE = 'bibliobus-v12';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png'
+  './icon-kmj-192.png',
+  './icon-kmj-512.png'
 ];
 
 self.addEventListener('install', e => {
