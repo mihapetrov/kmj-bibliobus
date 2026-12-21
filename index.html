@@ -568,9 +568,6 @@ function renderDay(d) {
   const moon    = getMoonPhase(d);
   
   const TAGS  = ['OŠ','GD','VRT','VD','AP','DU','TRG','REST','RP','ZAV'];
-  const last  = parts[parts.length - 1];
-  const type  = parts.length > 1 && TAGS.includes(last) ? last : '';
-  const place = type ? parts.slice(0, -1).join(' ') : s.n;
 
   let html = `<div class="bb-day-card">
     <div class="bb-day-header">
@@ -596,8 +593,9 @@ function renderDay(d) {
     for (const s of sorted) {
       const ic    = getIcon(s.n);
       const parts = s.n.split(' ');
-      const type  = parts[parts.length - 1];
-      const place = parts.slice(0, -1).join(' ');
+      const last  = parts[parts.length - 1];
+      const type  = parts.length > 1 && TAGS.includes(last) ? last : '';
+      const place = type ? parts.slice(0, -1).join(' ') : s.n;
       const url   = mapsUrl(s.n);
       const tag   = url ? `a href="${url}" target="_blank" onclick="gaEvent('open_maps',{stop_name:'${s.n}'})"` : 'div';
       const close = url ? 'a' : 'div';
@@ -624,7 +622,8 @@ function renderDay(d) {
 // NAVIGACIJA PO DNEVIH
 // ============================================================
 function changeDay(delta) {
-  cur = new Date(cur.getTime() + delta * 86400000);
+  /*cur = new Date(cur.getTime() + delta * 86400000);*/
+  cur = new Date(cur.getFullYear(), cur.getMonth(), cur.getDate() + delta);
   document.getElementById('datePicker').value = toKey(cur);
   renderDay(cur);
   gaEvent('select_date', {selected_date: toKey(cur), method: delta === 0 ? 'today_button' : 'nav_arrow'});
