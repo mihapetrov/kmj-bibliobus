@@ -1,5 +1,5 @@
 // Bibliobus Service Worker – offline podpora
-const CACHE = 'bibliobus-v15';
+const CACHE = 'bibliobus-v16';
 const ASSETS = [
   './',
   './index.html',
